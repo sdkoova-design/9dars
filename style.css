@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    font-family: "Mulish", sans-serif;
+}
+.contener{
+    max-width: 85%;
+    margin: 0 auto;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 46px 0 91px;
+}
+ul{
+    display: flex;
+    gap: 41px   ;
+    color: gray;
+    font-size: 20px;
+    font-weight: 700;
+}
+li:hover{
+    color: black;
+    cursor: pointer;
+}
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.content div{
+    max-width: 440px;
+}
+.content h1{
+    font-size: 45px;
+    font-weight: 700;
+}
+.content p{
+    color: gray;
+    font-weight: 300;
+    font-size: 19px;
+    padding: 26px 035px;
+}
+.content button{
+    padding: 14px 37px;
+    border-radius: 55px;
+    background-color: transparent;
+    border: 2px solid #458FF6;
+    color: #458FF6;
+}
+.content button:hover{
+    background-color: #458FF6;
+    border: 2px solid transparent;
+    color: white;
+}
+.section1-title{
+    text-align: center;
+    font-weight: 700;
+    font-size: 35px;
+}
+.section1-title2{
+    font-weight: 300;
+    font-size: 18px;
+    color: #7D7987;
+    text-align: center;
+    margin: 61px 36px 36px;
+}
+.card{
+    width: 380px;
+    background-color: #E7E7E7;
+    padding: 68px 58px 28px 41px;
+    border-radius: 20px;
+}
+.card:hover{
+    background-color: #458FF6;
+    color: white;
+}
+.text{
+    font-size: 24px;
+    font-weight: 700;
+    padding: 40px 0;
+}
+.text2{
+    font-size: 16px;
+    font-weight: 300;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.tugma{
+    padding: 14px 37px;
+    border-radius: 55px;
+    background-color: transparent;
+    border: 2px solid #458FF6;
+    color: #458FF6;
+    display: flex;
+align-items: center;
+justify-content: center;
+}
+.tugma:hover{
+    background-color: #458FF6;
+    border: 2px solid transparent;
+    color: white;
+}
+.section2-title{
+    padding: 152px 109px;
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+}
+.section2-cards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.section2-right{
+    width: 435px;
+}
+.section2-right p:nth-child(1) {
+    font-weight: 700;
+    font-size: 36px;
+}
+.section2-right p:nth-child(2) {
+    color: gray;
+    padding: 62px 0 41px;
+    
+}
+.section2-right button{
+    padding: 14px 37px;
+    border-radius: 55px;
+    background-color: transparent;
+    border: 2px solid #458FF6;
+    color: #458FF6;
+}
+.section2-right button:hover{
+    background-color: #458FF6;
+    border: 2px solid transparent;
+    color: white;
+}
+.card-box{
+   padding: 30px 84px 42px 30px;
+}
+.card-check{
+    width: 380px;
+    background-color: rgb(238, 228, 228);
+}
+.card-check:hover{
+    background-color: #458FF6;
+    color: white;
+}
+.card-check p:nth-child(1) {
+    font-weight: 700;
+    font-size: 21px;
+}
+.card-check p:nth-child(2) {
+    color: gray;
+    padding: 18px 0;
+}
+.card-check p:nth-child(3) {
+    font-weight: 600;
+    font-size: 17px;
+    color: #4089ED;
+    
+}
+.card-list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.section2-button{
+    padding: 14px 37px;
+    border-radius: 55px;
+    background-color: transparent;
+    border: 2px solid #458FF6;
+    color: #458FF6;
+    display: flex;
+    justify-content: center;
+    margin:43px 0 230px ;
+}  
+.section2-button:hover{
+    background-color: #458FF6;
+    border: 2px solid transparent;
+    color: white;
+}
+.rang{
+    background-color: #4089ED;
+    padding: 159px  0 131px;
+    color: white;
+}
+.ota{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.bola1{
+    width: 386px;
+}
+.bola2{
+    width: 644px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 117px;
+}
+.bola3 p:nth-child(1) {
+    font-weight: 100;
+    font-size: 24px;
+    padding: 25px 0 20px 0;
+}
+.bola3 p:nth-child(2) {
+    padding: 21px 0 10px 0;
+    font-weight: 800;
+    font-size: 19px;
+   color: rgba(255, 255, 255, 0.555);
+}
+.bola3 p:nth-child(3) {
+    padding: 21px 0 10px 0;
+    font-weight: 800;
+    font-size: 19px;
+   color: rgba(255, 255, 255, 0.555);
+}
